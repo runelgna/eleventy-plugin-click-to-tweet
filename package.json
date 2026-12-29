@@ -1,0 +1,25 @@
+{
+  "name": "eleventy-plugin-click-to-tweet",
+  "version": "0.1.0",
+  "description": "A click-to-tweet shortcode for Eleventy (11ty). No client JavaScript, no tracking.",
+  "keywords": ["eleventy", "eleventy-plugin", "11ty", "click-to-tweet", "twitter", "x", "share", "blog"],
+  "homepage": "https://twigor.com/tools/click-to-tweet-generator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/runelgna/eleventy-plugin-click-to-tweet.git"
+  },
+  "bugs": "https://github.com/runelgna/eleventy-plugin-click-to-tweet/issues",
+  "license": "MIT",
+  "author": "Twigor (https://twigor.com/)",
+  "main": "index.js",
+  "files": ["index.js", "click-to-tweet.css"],
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@11ty/eleventy": ">=2.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

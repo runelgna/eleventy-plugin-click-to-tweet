@@ -1,0 +1,20 @@
+.ctt {
+  margin: 2em 0;
+  padding: 1.25em 1.5em;
+  color: var(--ctt-color, inherit);
+  background: var(--ctt-background, transparent);
+  border: 1px solid var(--ctt-border, currentColor);
+  border-radius: var(--ctt-radius, 12px);
+}
+.ctt blockquote {
+  margin: 0 0 0.75em;
+  padding: 0;
+  border: 0;
+  font-size: 1.25em;
+  line-height: 1.4;
+}
+.ctt a {
+  color: var(--ctt-link, inherit);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
